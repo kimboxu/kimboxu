@@ -35,7 +35,7 @@
 
 ## ⏱️ Coding Activity (WakaTime)
 <!--START_SECTION:kimboxu_waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-99%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-99%20hrs%205%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-53%20mins-blue?style=flat)
 
@@ -114,7 +114,7 @@ Jupyter Notebook         1 repo              ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜�
 
 
 
- Last Updated on 2026년 12월 10일 02:16:01 UTC UTC
+ Last Updated on 2026년 12월 10일 21:54:44 UTC UTC
 <!--END_SECTION:kimboxu_waka-->
 
 ---
