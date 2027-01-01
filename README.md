@@ -35,7 +35,7 @@
 
 ## ⏱️ Coding Activity (WakaTime)
 <!--START_SECTION:kimboxu_waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-100%20hrs%2049%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-105%20hrs%2021%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-53%20mins-blue?style=flat)
 
@@ -47,7 +47,7 @@
 
 > 📦 GitHub의 234.6 kB만큼의 저장소를 사용하고 있어요. 
  > 
-> 🏆 555 만큼의 Contributions을 2026년에 했어요
+> 🏆 1 만큼의 Contributions을 2027년에 했어요
  > 
 > 💼 구직중이에요.
  > 
@@ -116,7 +116,7 @@ Jupyter Notebook         1 repo              ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜�
 
 
 
- Last Updated on 2026년 12월 31일 23:04:23 UTC UTC
+ Last Updated on 2027년 01월 01일 05:03:13 UTC UTC
 <!--END_SECTION:kimboxu_waka-->
 
 ---
