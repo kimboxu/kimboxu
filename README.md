@@ -45,9 +45,9 @@
 
 **🐱 저의 GitHub 정보에요.** 
 
-> 📦 GitHub의 235.4 kB만큼의 저장소를 사용하고 있어요. 
+> 📦 GitHub의 235.5 kB만큼의 저장소를 사용하고 있어요. 
  > 
-> 🏆 8 만큼의 Contributions을 2027년에 했어요
+> 🏆 16 만큼의 Contributions을 2027년에 했어요
  > 
 > 💼 구직중이에요.
  > 
@@ -116,7 +116,7 @@ Jupyter Notebook         1 repo              ⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜�
 
 
 
- Last Updated on 2027년 01월 02일 04:37:08 UTC UTC
+ Last Updated on 2027년 01월 02일 12:56:17 UTC UTC
 <!--END_SECTION:kimboxu_waka-->
 
 ---
